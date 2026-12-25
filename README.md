@@ -11,20 +11,21 @@
 
 # Ghaith Kelil
 
-Vantaa, Finland · ICT Engineering @ Metropolia · Networking
+Vantaa, Finland · ICT Engineering @ Metropolia · Software and networking
 
 ### 👋 About me
-- 4th-year ICT Engineering student. Graduating May 2027.
-- Looking for a networking or datacenter internship for summer 2027.
-- Completed all three Cisco CCNA courses.
-
-### 🏠 Home lab
-Proxmox server running Immich. It stores my family's photos and videos, so we don't pay for cloud storage for 7 people.
+- Final-year ICT Engineering student at Metropolia. Graduating June 2027.
+- Looking for a software or infrastructure internship for summer 2027.
+- I build Python tools that solve my own real problems.
+- Completed the Cisco CCNA training package.
 
 ### 🔨 Projects
-- **Employee Management Portal:** Node.js, React, SQL, role-based access
-- **MemoryMap:** Windows memory forensics tool in Python
-- **Subnet Calculator:** Flask app
+- **[ShopWatch](https://github.com/GhaithKelil/shopwatch):** monitors orders in my two Etsy stores and sends alerts to Telegram. Python, FastAPI, SQLite, Docker
+- **[MemoryMap](https://github.com/GhaithKelil/memorymap):** checks if passwords stay in Windows memory after logout. Python
+- **[Subnet Calculator](https://github.com/GhaithKelil/subnet-calculator):** command-line tool for planning networks. Python
+
+### 🏠 Home lab
+Proxmox server running Immich. It stores my family's photos and videos, so we don't pay for cloud storage.
 
 ### 🚀 Tools
 
